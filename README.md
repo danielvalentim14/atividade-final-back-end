@@ -25,8 +25,8 @@ Globais: cors, json e log (nome do projeto, horário, método e rota).
 | POST /login | validarLogin |
 
 ## Testes para os prints (Thunder Client), salvar em prints/
-1. POST /login `{"email":"integrante1@email.com","senha":"teste123"}` -> 200
-2. POST /usuarios `{"nome":"Novo","email":"novo@email.com","senha":"teste123"}` -> 201
+1. POST /login `{"email":"daniel@email.com","senha":"teste123"}` -> 200
+2. POST /usuarios `{"nome":"Daniel","email":"daniel2@email.com","senha":"teste123"}` -> 201
 3. POST /buques `{"nome":"Girassóis","preco":90,"quantidadeFlores":6,"ocasiao":"aniversário"}` -> 201
 4. POST /buques `{"nome":"Girassóis","preco":90,"quantidadeFlores":200,"ocasiao":"aniversário"}` -> 400 (middleware do tema)
 5. GET /buques/abc -> 400
