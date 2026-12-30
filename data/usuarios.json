@@ -1,0 +1,6 @@
+[
+   { "id": 1, "nome": "Daniel", "email": "daniel@email.com", "senha": "teste123" },
+  { "id": 2, "nome": "Denilson", "email": "denilson@email.com", "senha": "teste123" },
+  { "id": 3, "nome": "Mikelvis", "email": "mikelvis@email.com", "senha": "teste123" },
+  { "id": 4, "nome": "Guilherme", "email": "guilherme@email.com", "senha": "teste123" }
+]

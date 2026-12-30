@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nome": "Rosas vermelhas",
+    "preco": 120,
+    "quantidadeFlores": 12,
+    "ocasiao": "romântico"
+  },
+  {
+    "id": 2,
+    "nome": "Lírios brancos",
+    "preco": 180,
+    "quantidadeFlores": 20,
+    "ocasiao": "casamento"
+  },
+  {
+    "id": 3,
+    "nome": "Daniel",
+    "preco": 50,
+    "quantidadeFlores": 12,
+    "ocasiao": "formatura"
+  }
+]
